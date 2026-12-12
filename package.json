@@ -1,0 +1,16 @@
+{
+  "name": "village-line",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "22.23.4",
+    "npm": "10.9.9"
+  },
+  "scripts": {
+    "test": "node --test",
+    "build": "node pack.js",
+    "start": "node line.js",
+    "profile": "node drive.js"
+  }
+}
